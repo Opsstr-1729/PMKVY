@@ -242,19 +242,14 @@ export default function CourseDirectory({
                     </p>
                   </div>
                 </div>
-                <div className="flex items-center gap-2">
-                  <span className="text-[11px] font-extrabold text-[#0e5774] bg-[#f0f7f9] px-2.5 py-0.5 rounded border border-[#0e5774]/20">
-                    {generalCourses.length} {generalCourses.length === 1 ? 'Course' : 'Courses'}
-                  </span>
-                  {caregivingCourses.length > 0 && (
-                    <a
-                      href="#caregiving-courses-section"
-                      className="text-[11px] font-bold text-teal-700 hover:text-teal-900 underline underline-offset-2"
-                    >
-                      Jump to Caregiving Courses ↓
-                    </a>
-                  )}
-                </div>
+                {caregivingCourses.length > 0 && (
+                  <a
+                    href="#caregiving-courses-section"
+                    className="text-[11px] font-bold text-teal-700 hover:text-teal-900 underline underline-offset-2"
+                  >
+                    Jump to Caregiving Courses ↓
+                  </a>
+                )}
               </div>
 
               {viewMode === 'table' ? (
@@ -416,9 +411,6 @@ export default function CourseDirectory({
                     </p>
                   </div>
                 </div>
-                <span className="text-[11px] font-extrabold text-teal-800 bg-white px-2.5 py-0.5 rounded border border-teal-200">
-                  {caregivingCourses.length} {caregivingCourses.length === 1 ? 'Course' : 'Courses'}
-                </span>
               </div>
 
               {viewMode === 'table' ? (
