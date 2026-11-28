@@ -5,6 +5,7 @@ import Hero from './components/Hero';
 import DistrictSelector from './components/DistrictSelector';
 import CourseDirectory from './components/CourseDirectory';
 import EnquiryModal from './components/EnquiryModal';
+import AnimatedCounter from './components/AnimatedCounter';
 import { 
   Landmark, 
   Layers, 
@@ -199,7 +200,9 @@ export default function App() {
             </div>
             <div>
               <span className="block text-[9px] font-extrabold text-slate-400 uppercase tracking-widest">Active Centers</span>
-              <span className="text-xl font-black text-[#0e5774] leading-tight block">{stats.institutionsCount}</span>
+              <span className="text-xl font-black text-[#0e5774] leading-tight block">
+                <AnimatedCounter value={stats.institutionsCount} duration={900} />
+              </span>
               <span className="block text-[10px] text-slate-500 font-medium">State Accredited</span>
             </div>
           </div>
@@ -210,7 +213,9 @@ export default function App() {
             </div>
             <div>
               <span className="block text-[9px] font-extrabold text-slate-400 uppercase tracking-widest">Skill Sectors</span>
-              <span className="text-xl font-black text-[#0e5774] leading-tight block">{stats.sectorsCount}</span>
+              <span className="text-xl font-black text-[#0e5774] leading-tight block">
+                <AnimatedCounter value={stats.sectorsCount} duration={900} />
+              </span>
               <span className="block text-[10px] text-slate-500 font-medium">Industry Domains</span>
             </div>
           </div>
@@ -221,7 +226,9 @@ export default function App() {
             </div>
             <div>
               <span className="block text-[9px] font-extrabold text-slate-400 uppercase tracking-widest">Course Roles</span>
-              <span className="text-xl font-black text-[#0e5774] leading-tight block">{courses.length}</span>
+              <span className="text-xl font-black text-[#0e5774] leading-tight block">
+                <AnimatedCounter value={courses.length} duration={1100} />
+              </span>
               <span className="block text-[10px] text-slate-500 font-medium">Accredited Roles</span>
             </div>
           </div>
@@ -232,7 +239,9 @@ export default function App() {
             </div>
             <div>
               <span className="block text-[9px] font-extrabold text-slate-400 uppercase tracking-widest">Avg Duration</span>
-              <span className="text-xl font-black text-[#0e5774] leading-tight block">{stats.avgDuration} Hrs</span>
+              <span className="text-xl font-black text-[#0e5774] leading-tight block">
+                <AnimatedCounter value={stats.avgDuration} duration={1300} suffix=" Hrs" />
+              </span>
               <span className="block text-[10px] text-slate-500 font-medium">Certified Hours</span>
             </div>
           </div>
