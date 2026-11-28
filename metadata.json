@@ -1,0 +1,6 @@
+{
+  "name": "PMKVY 4.0 Kerala Skill Portal",
+  "description": "Interactive skill development training finder and information directory for Pradhan Mantri Kaushal Vikas Yojana (PMKVY) 4.0 in Kerala, implemented by KASE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
