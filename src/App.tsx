@@ -22,7 +22,7 @@ export default function App() {
 
   // User-submitted enquiries stored in LocalStorage
   const [myEnquiries, setMyEnquiries] = useState<any[]>([]);
-  const appScriptUrl = 'https://script.google.com/macros/s/AKfycbwnXISCRoWyvJ-sI9aD8Us168t-IEbbUk-Ojm0_708JI68an56znvYwBeCHjANJhdnx/exec';
+  const appScriptUrl = 'https://script.google.com/macros/s/AKfycbz_h4f_p_SSE4WZCDAPmsD7l9aGLEVKI5yRTbRkwoH_TPtYzaUQHiRLSPmdiOiZmOko/exec';
 
   useEffect(() => {
     // Load local enquiries on mount
