@@ -313,7 +313,7 @@ export default function App() {
               </p>
               <p className="flex items-center gap-1.5 text-slate-300">
                 <Mail className="w-3.5 h-3.5 text-[#0e5774]" />
-                <span>info@kase.in</span>
+                <span>execss.kase@gmail.com</span>
               </p>
             </div>
           </div>
@@ -324,11 +324,6 @@ export default function App() {
 
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center text-[10px] text-slate-500 gap-3">
           <p>© 2026 PMKVY 4.0 Kerala Directory Finder. Supported by Kerala Academy for Skills Excellence (KASE).</p>
-          <div className="flex items-center gap-3 font-mono">
-            <span>Built with React + Vite</span>
-            <span>•</span>
-            <span>Responsive Native UX</span>
-          </div>
         </div>
       </footer>
 
